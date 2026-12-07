@@ -1,0 +1,11 @@
+﻿backup/
+node_modules/
+audit.txt
+todo*.txt
+blk*.txt
+tr*.txt
+index.json
+missing.json
+*-cands.json
+*.png
+
