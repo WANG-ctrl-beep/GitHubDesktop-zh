@@ -105,6 +105,10 @@ Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue
 
 **GitHub API / git 命令返回的报错原文不译**：那些文本由服务端或 git 生成，不在前端 bundle 里。
 
+**登录窗口（Connect to GitHub / Sign in with your browser）改不了**：这个窗口渲染的是 `github.com` 远端返回的 OAuth 授权页，不是本地 HTML。核对过：`Connect to GitHub`、`Sign in with your browser`、`Browser/Device`、`Don't have an account?` 这些字符串在 `resources\app` 的全部文件里一条都搜不到。想让它显示中文，去 GitHub 网页 Settings → Appearance → Language 把账号语言设成简体中文，该页面会跟随；登录只需一次，之后不再出现。
+
+**主题与缩略图等图片资源不译**：`static\` 下的 SVG/PNG 里的文字是矢量路径，改需重绘。
+
 ## 免责声明
 
 本项目为**非官方**汉化补丁，与 GitHub, Inc. 无关。
